@@ -16,7 +16,7 @@
 
 # 📊 GitHub Stats:
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harinarayana1457-cmyk&bg_color=0d1117&color=38bdf8&line=ff3d8b&point=e0f7ff&area=true&area_color=38bdf8&hide_border=false&custom_title=Contribution%20Pulse" alt="Activity Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harinarayana1457-cmyk&theme=tokyonight" alt="GitHub Profile Details" width="100%" />
 </p>
 
 # ✍️ Random Dev Quote
