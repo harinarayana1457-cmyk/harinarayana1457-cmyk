@@ -16,7 +16,7 @@
 
 # 📊 GitHub Stats:
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Multilingual+Accessibility+%26+Public+Health+Tech;Full-Stack+Web+%2B+Edge+AI+%2B+Embedded+Systems;Blending+Engineering+with+Cinema+%26+Storytelling" alt="Typing SVG" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harinarayana1457-cmyk&bg_color=0d1117&color=38bdf8&line=ff3d8b&point=e0f7ff&area=true&area_color=38bdf8&hide_border=false&custom_title=Contribution%20Pulse" alt="Activity Graph" width="100%" />
 </p>
 
 # ✍️ Random Dev Quote
