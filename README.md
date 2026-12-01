@@ -16,7 +16,7 @@
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=harinarayana1457-cmyk&theme=dark&hide_border=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=harinarayana1457-cmyk&theme=dark&hide_border=true)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=harinarayana1457-cmyk&theme=dark&hide_border=true)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=harinarayana1457-cmyk&theme=dark&hide_border=true&layout=compact)
 
 # ✍️ Random Dev Quote
