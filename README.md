@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="./hari-header.svg" alt="HARI NARAYANA" width="100%" />
+</p>
+
+<p align="center">
   <img src="./github-pixel-banner-v2.jpg" alt="Neo-Tokyo Pixel Art Banner" width="100%" />
 </p>
 
