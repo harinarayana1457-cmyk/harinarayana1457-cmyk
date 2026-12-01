@@ -15,10 +15,9 @@
 </p>
 
 # 📊 GitHub Stats:
-<p align="center">
-  <img width="56%" src="https://streak-stats.demolab.com?user=harinarayana1457-cmyk&theme=tokyonight&background=0d1117&border=243047&stroke=1e293b&ring=38bdf8&fire=ff3d8b&currStreakNum=ffffff&sideNums=38bdf8&currStreakLabel=ff3d8b&sideLabels=94a3b8&dates=64748b&border_radius=12" alt="GitHub Streak" />
-  <img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harinarayana1457-cmyk&theme=tokyonight" alt="Most Used Languages" />
-</p>
+![](https://github-readme-stats.vercel.app/api?username=harinarayana1457-cmyk&theme=dark&hide_border=true)
+![](https://github-readme-streak-stats.herokuapp.com/?user=harinarayana1457-cmyk&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=harinarayana1457-cmyk&theme=dark&hide_border=true&layout=compact)
 
 # ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
