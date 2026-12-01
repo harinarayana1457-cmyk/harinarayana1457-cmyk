@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./github-pixel-banner-v2.jpg" alt="Neo-Tokyo Pixel Art Banner" width="100%" />
+  <img src="./neo-tokyo-alive.svg" alt="Neo-Tokyo Rooftop Live Banner" width="100%" />
 </p>
 
 # 💫 About Me:
