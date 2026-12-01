@@ -11,9 +11,9 @@
 </p>
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=harinarayana1457-cmyk&theme=dark&hide_border=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=harinarayana1457-cmyk&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=harinarayana1457-cmyk&theme=dark&hide_border=true&layout=compact)
+<p align="center">
+  <img src="./github-stats-neo.svg" alt="GitHub Stats" width="100%" />
+</p>
 
 # ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
