@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="126" viewBox="0 0 880 126" role="img" aria-label="HARI NARAYANA — Matrix Decrypt Header">
+  <defs>
+    <!-- Phosphor Neon Glow -->
+    <filter id="glowStrong" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="glowSoft" x="-10%" y="-25%" width="120%" height="150%">
+      <feGaussianBlur stdDeviation="1.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Subtle CRT Scanlines -->
+    <pattern id="crtScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="3" x2="4" y2="3" stroke="#000000" stroke-opacity="0.24" stroke-width="1" />
+    </pattern>
+
+    <!-- Sweep Gradient Behind Decrypted Text -->
+    <linearGradient id="headGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dff9e" stop-opacity="0" />
+      <stop offset="50%" stop-color="#7dff9e" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#7dff9e" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- ClipPath 1: Reveals the clean HARI NARAYANA from left to right -->
+    <clipPath id="revealClip">
+      <rect class="reveal-rect" x="0" y="0" width="0" height="126" />
+    </clipPath>
+
+    <!-- ClipPath 2: Trailing glitch/matrix scramble band right at the decrypt head -->
+    <clipPath id="glitchHeadClip">
+      <rect class="glitch-rect" x="0" y="0" width="120" height="126" />
+    </clipPath>
+
+    <!-- ClipPath 3: Unrevealed dim pixel-noise ahead of the decrypt head -->
+    <clipPath id="unrevealedClip">
+      <rect class="ahead-rect" x="0" y="0" width="880" height="126" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .ascii {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+      font-size: 13.4px;
+      font-weight: 700;
+      white-space: pre;
+    }
+    .clean-txt { fill: #7dff9e; }
+    .glitch-txt { fill: #9effb8; }
+    .noise-txt { fill: #3ea862; opacity: 0.42; }
+
+    /* 7.5s smooth loop: 0-48% decrypts left->right, 48-88% holds full name, 88-100% resets */
+    @keyframes revealSweep {
+      0%    { width: 0px; }
+      48%   { width: 860px; }
+      88%   { width: 860px; }
+      94%   { width: 0px; }
+      100%  { width: 0px; }
+    }
+    @keyframes glitchHeadMove {
+      0%    { x: -30px; opacity: 1; }
+      48%   { x: 840px; opacity: 1; }
+      52%   { x: 890px; opacity: 0; }
+      93%   { x: -30px; opacity: 0; }
+      96%   { x: -30px; opacity: 1; }
+      100%  { x: -30px; opacity: 1; }
+    }
+    @keyframes aheadShrink {
+      0%    { x: 20px; width: 860px; }
+      48%   { x: 880px; width: 0px; }
+      88%   { x: 880px; width: 0px; }
+      94%   { x: 20px; width: 860px; }
+      100%  { x: 20px; width: 860px; }
+    }
+    @keyframes flickerA {
+      0%, 100% { opacity: 0.95; }
+      33% { opacity: 0.2; }
+      66% { opacity: 0.85; }
+    }
+    @keyframes flickerB {
+      0%, 100% { opacity: 0.25; }
+      33% { opacity: 0.95; }
+      66% { opacity: 0.35; }
+    }
+
+    .reveal-rect { animation: revealSweep 7.5s linear infinite; }
+    .glitch-rect { animation: glitchHeadMove 7.5s linear infinite; }
+    .ahead-rect  { animation: aheadShrink 7.5s linear infinite; }
+    .flick-a     { animation: flickerA 0.28s steps(2) infinite; }
+    .flick-b     { animation: flickerB 0.23s steps(2) infinite; }
+  </style>
+
+  <!-- Seamless GitHub Dark Carbon Background -->
+  <rect width="880" height="126" rx="10" fill="#0d1117" />
+
+  <!-- LAYER 1: Dim Pixel-Noise Silhouette Ahead of the Decrypt Wave -->
+  <g clip-path="url(#unrevealedClip)" filter="url(#glowSoft)">
+    <text x="24" y="32" class="ascii noise-txt" xml:space="preserve">▒▒   ▒▒  ░░░░░  ▒▒▒▒▒▒  ▒▒     ▒▒▒    ▒▒  ░░░░░  ▒▒▒▒▒▒   ░░░░░  ▒▒    ▒▒  ░░░░░  ▒▒▒    ▒▒  ░░░░░  </text>
+    <text x="24" y="48" class="ascii noise-txt" xml:space="preserve">░░   ░░ ▒▒   ▒▒ ░░   ░░ ░░     ░░░░   ░░ ▒▒   ▒▒ ░░   ░░ ▒▒   ▒▒  ░░  ░░  ▒▒   ▒▒ ░░░░   ░░ ▒▒   ▒▒ </text>
+    <text x="24" y="64" class="ascii noise-txt" xml:space="preserve">▒▒▒▒▒▒▒ ░░░░░░░ ▒▒▒▒▒▒  ▒▒     ▒▒ ▒▒  ▒▒ ░░░░░░░ ▒▒▒▒▒▒  ░░░░░░░   ▒▒▒▒   ░░░░░░░ ▒▒ ▒▒  ▒▒ ░░░░░░░ </text>
+    <text x="24" y="80" class="ascii noise-txt" xml:space="preserve">░░   ░░ ▒▒   ▒▒ ░░   ░░ ░░     ░░  ▒▒ ░░ ▒▒   ▒▒ ░░   ░░ ▒▒   ▒▒    ░░    ▒▒   ▒▒ ░░  ▒▒ ░░ ▒▒   ▒▒ </text>
+    <text x="24" y="96" class="ascii noise-txt" xml:space="preserve">▒▒   ▒▒ ░░   ░░ ▒▒   ▒▒ ▒▒     ▒▒   ▒▒▒▒ ░░   ░░ ▒▒   ▒▒ ░░   ░░    ▒▒    ░░   ░░ ▒▒   ▒▒▒▒ ░░   ░░ </text>
+    <text x="24" y="112" class="ascii noise-txt" xml:space="preserve">░░   ░░ ░░   ░░ ░░   ░░ ░░     ░░    ░░░ ░░   ░░ ░░   ░░ ░░   ░░    ░░    ░░   ░░ ░░    ░░░ ░░   ░░ </text>
+  </g>
+
+  <!-- LAYER 2: Active Matrix Glitch-Decrypt Band Sweeping Left -> Right -->
+  <g clip-path="url(#glitchHeadClip)" filter="url(#glowStrong)">
+    <rect x="0" y="14" width="880" height="104" fill="url(#headGlow)" />
+    <g class="flick-a">
+      <text x="24" y="32" class="ascii glitch-txt" xml:space="preserve">4#  1@  %$#01=  |7#&amp;*+  $1     4#@   1%  01=*#$  4#1%@=   *7$1%  1#    4@  %$#10  4#@   1%  *7$1%# </text>
+      <text x="24" y="48" class="ascii glitch-txt" xml:space="preserve">*7  $%  1-|=4#  @#1%7*  =|     %$1#  @#  1-|=4#  $%01*+  @#1-|=   4#  1%  1-|=4#  %$1#  @#  @#1-|= </text>
+      <text x="24" y="64" class="ascii glitch-txt" xml:space="preserve">1-|=4#% @#1%7*$ 4#%$1-  #*     1- 4# @#  @#1%7*$ 4#%$1-  @#1%7*$   1%|4   @#1%7*$ 1- 4# @#  @#1%7*$ </text>
+      <text x="24" y="80" class="ascii glitch-txt" xml:space="preserve">#*  $1  %4@#1-  1-|=4#  %4     $1  #* 1- %4@#1-  1-|=4#  %4@#1-    #*     %4@#1-  $1  #* 1- %4@#1- </text>
+      <text x="24" y="96" class="ascii glitch-txt" xml:space="preserve">@#  1%  $1-*7#  @#1%7*  1-     @#   1%$# $1-*7#  @#1%7*  $1-*7#    1-     $1-*7#  @#   1%$# $1-*7# </text>
+      <text x="24" y="112" class="ascii glitch-txt" xml:space="preserve">1=  4#  *7  $%  1=  4#  $%     1=    4#% *7  $%  1=  4#  *7  $%    4#     *7  $%  1=    4#% *7  $% </text>
+    </g>
+    <g class="flick-b">
+      <text x="24" y="32" class="ascii glitch-txt" xml:space="preserve">$%  #*  10@#=|  %7*4#1  @=     $%1   #*  =|10@#  %7*4#1   10@#=  $%    #*  =|10@#  $%1   #*  =|10@# </text>
+      <text x="24" y="48" class="ascii glitch-txt" xml:space="preserve">4#  1=  %$*7@#  1-4#$%  4#     1-4#  $%  %$*7@#  1-4#$%  %$*7@#   $%  #*  %$*7@#  1-4#  $%  %$*7@# </text>
+      <text x="24" y="64" class="ascii glitch-txt" xml:space="preserve">@#1%7*$ 4#1-|=* $%10@#  1%     $% 1- 4#  4#1-|=* $%10@#  4#1-|=*   @#1%   4#1-|=* $% 1- 4#  4#1-|=* </text>
+      <text x="24" y="80" class="ascii glitch-txt" xml:space="preserve">1-  4#  @#1%$7  $%1-4#  @#     4#  1- $% @#1%$7  $%1-4#  @#1%$7    1%     @#1%$7  4#  1- $% @#1%$7 </text>
+      <text x="24" y="96" class="ascii glitch-txt" xml:space="preserve">$%  #*  1-4#$%  1-4#$%  4#     1-   $%4# 1-4#$%  1-4#$%  1-4#$%    @#     1-4#$%  1-   $%4# 1-4#$% </text>
+      <text x="24" y="112" class="ascii glitch-txt" xml:space="preserve">*7  $%  1=  4#  *7  $%  1=     *7    $%1 1=  4#  *7  $%  1=  4#    $%     1=  4#  *7    $%1 1=  4# </text>
+    </g>
+  </g>
+
+  <!-- LAYER 3: Clean Glowing Phosphor-Green HARI NARAYANA Revealed Left -> Right -->
+  <g clip-path="url(#revealClip)" filter="url(#glowStrong)">
+    <text x="24" y="32" class="ascii clean-txt" xml:space="preserve">██╗  ██╗ █████╗ ██████╗ ██╗    ███╗   ██╗ █████╗ ██████╗  █████╗ ██╗   ██╗ █████╗ ███╗   ██╗ █████╗ </text>
+    <text x="24" y="48" class="ascii clean-txt" xml:space="preserve">██║  ██║██╔══██╗██╔══██╗██║    ████╗  ██║██╔══██╗██╔══██╗██╔══██╗╚██╗ ██╔╝██╔══██╗████╗  ██║██╔══██╗</text>
+    <text x="24" y="64" class="ascii clean-txt" xml:space="preserve">███████║███████║██████╔╝██║    ██╔██╗ ██║███████║██████╔╝███████║ ╚████╔╝ ███████║██╔██╗ ██║███████║</text>
+    <text x="24" y="80" class="ascii clean-txt" xml:space="preserve">██╔══██║██╔══██║██╔══██╗██║    ██║╚██╗██║██╔══██║██╔══██╗██╔══██║  ╚██╔╝  ██╔══██║██║╚██╗██║██╔══██║</text>
+    <text x="24" y="96" class="ascii clean-txt" xml:space="preserve">██║  ██║██║  ██║██║  ██║██║    ██║ ╚████║██║  ██║██║  ██║██║  ██║   ██║   ██║  ██║██║ ╚████║██║  ██║</text>
+    <text x="24" y="112" class="ascii clean-txt" xml:space="preserve">╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝    ╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝</text>
+  </g>
+
+  <!-- Subtle CRT Scanlines -->
+  <rect width="880" height="126" rx="10" fill="url(#crtScan)" />
+</svg>
