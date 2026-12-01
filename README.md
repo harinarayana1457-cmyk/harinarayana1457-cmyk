@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=36&duration=2600&pause=1200&color=7DFF9E&center=true&vCenter=true&width=760&height=64&lines=Hi%2C+I'm+Hari+Narayana;HARI+NARAYANA+%2F%2F+DEV" alt="Hi, I'm Hari Narayana" />
+  <img src="./hari-decrypt.svg" alt="HARI NARAYANA" width="100%" />
 </p>
 
 <p align="center">
