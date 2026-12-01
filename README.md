@@ -16,7 +16,8 @@
 
 # 📊 GitHub Stats:
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harinarayana1457-cmyk&theme=tokyonight" alt="GitHub Profile Details" width="100%" />
+  <img height="168" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harinarayana1457-cmyk&theme=tokyonight" alt="GitHub Stats" />
+  <img height="168" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harinarayana1457-cmyk&theme=tokyonight" alt="Most Commit Languages" />
 </p>
 
 # ✍️ Random Dev Quote
